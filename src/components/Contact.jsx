@@ -92,7 +92,7 @@ function Contact({ prefilledService }) {
               </div>
               <div className="channel-info">
                 <span className="channel-label">Email Support</span>
-                <a href="mailto:support@eneedsol.in" className="channel-value">support@eneedsol.in</a>
+                <a href="mailto:eneedsol797@gmail.com" className="channel-value">eneedsol797@gmail.com</a>
               </div>
             </div>
 

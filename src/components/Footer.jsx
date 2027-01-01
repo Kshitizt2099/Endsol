@@ -40,7 +40,7 @@ function Footer() {
               </div>
               <div className="footer-contact-row">
                 <Mail size={14} color="#ff5722" />
-                <span>Email: support@eneedsol.in</span>
+                <span>Email: eneedsol797@gmail.com</span>
               </div>
               <div className="footer-contact-row">
                 <MapPin size={14} color="#ff5722" />
